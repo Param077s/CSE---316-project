@@ -4,7 +4,7 @@ An operating-systems simulator that reallocates CPU and memory **while the syste
 
 **[▶ Run it in your browser](https://param077s.github.io/adaptres/)** — no install, no build step.
 
-<!-- ![AdaptRes running eight processes under a CPU bottleneck](docs/screenshot.png) -->
+![AdaptRes under load: twelve processes, CPU at 100%, the reallocation log showing low-priority work being throttled](docs/screenshot.png)
 
 ## The idea
 
